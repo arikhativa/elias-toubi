@@ -1,14 +1,68 @@
 <!doctype html>
-<html lang="en">
+<html lang="he" dir="rtl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>My Site</title>
+    <meta name="theme-color" content="#f7f3ec" />
+    <meta name="description" content="קליניקה לרפואה פנימית, אימונולוגיה קלינית ואלרגיה בחיפה. פרופסור אליאס טובי — פרטי המרפאה וקביעת תור." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="פרופסור אליאס טובי" />
+    <meta property="og:description" content="קליניקה לרפואה פנימית, אימונולוגיה קלינית ואלרגיה בחיפה." />
+    <title>פרופסור אליאס טובי</title>
+    <link rel="stylesheet" href="./assets/fonts.css" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
     <script src="./main.js" defer></script>
   </head>
   <body>
-    <h1>Hello, world!</h1>
-    <button id="hello" type="button">Click me</button>
-    <p id="message"></p>
+    <main class="page">
+      <header class="intro">
+        <p class="eyebrow">קליניקה פרטית בחיפה</p>
+        <h1>פרופסור אליאס טובי</h1>
+        <p class="specialties">רפואה פנימית · אימונולוגיה קלינית · אלרגיה · אסתמה · אורטיקריה · אטופיק דרמטיטיס</p>
+        <a class="appointment" href="tel:0524056662">
+          <span>לקביעת תור</span>
+          <span class="icon" data-icon="phone" aria-hidden="true"></span>
+        </a>
+      </header>
+
+      <section class="clinic card" aria-labelledby="clinic-title">
+        <img class="portrait" src="./assets/elias-toubi.png" width="1408" height="2048" alt="פרופסור אליאס טובי" fetchpriority="high" />
+        <div class="clinic-details">
+          <h2 id="clinic-title">פרטי המרפאה</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="icon" data-icon="pin" aria-hidden="true"></span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=שדרות+הנשיא+40+חיפה" target="_blank" rel="noopener noreferrer">שדרות הנשיא 40, חיפה</a>
+            </li>
+            <li class="phones">
+              <span class="icon" data-icon="phone" aria-hidden="true"></span>
+              <p>פרופסור אליאס טובי — <a href="tel:0524056662"><bdi dir="ltr">052-4056662</bdi></a><span class="separator"> | </span>מרפאה — <a href="tel:0548000828"><bdi dir="ltr">054-8000828</bdi></a></p>
+            </li>
+            <li>
+              <span class="icon" data-icon="globe" aria-hidden="true"></span>
+              <p>השירות ניתן בשפות: עברית, ערבית, אנגלית ורוסית</p>
+            </li>
+            <li>
+              <span class="icon" data-icon="mail" aria-hidden="true"></span>
+              <a class="email" href="mailto:elias.toubi@gmail.com" dir="ltr">elias.toubi@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="about card" aria-labelledby="about-title">
+        <h2 id="about-title">אודות פרופסור אליאס טובי</h2>
+        <div class="biography">
+          <p class="summary">פרופ׳ אליאס טובי הינו רופא מומחה ברפואה פנימית, אימונולוגיה קלינית, אלרגיה, אסתמה, אורטיקריה ואטופיק דרמטיטיס.</p>
+          <p>כיהן כמנהל המכון לאלרגיה ואימונולוגיה קלינית במרכז רפואי בני ציון-חיפה.</p>
+          <p>כיהן כמנהל רפואי של בית החולים האיטלקי בחיפה כ-44 שנים.</p>
+          <p>פרופסור טובי ממשיך להיות חבר סגל בפקולטה לרפואה בטכניון, מוזמן להשתתף בכנסים מדעיים בין לאומיים, בהם הוא מרצה בנושאים הקשורים במחלות אטואימוניות, אורטיקריה, ואטופיק דרמטיטיס ומפרסם מאמרים רפואיים רבים הקשורים בנושאים אלה.</p>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
