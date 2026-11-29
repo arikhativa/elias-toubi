@@ -39,7 +39,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; border-
 }
 
 .eyebrow { font-size: 15px; font-weight: 600; line-height: 1.4; letter-spacing: .04em; color: #6a5b45; }
-h1, h2 { width: 100%; color: var(--heading); font-weight: 700; }
+h1, h2 { width: 100%; color: var(--heading); font-family: "Noto Serif Hebrew", Georgia, serif; font-weight: 700; }
 h1 { font-size: 52px; line-height: 1.12; }
 h2 { font-size: 30px; line-height: 1.25; }
 .specialties { font-size: 20px; line-height: 1.65; color: #42584d; text-wrap: balance; }
